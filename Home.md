@@ -1,6 +1,6 @@
 # Introduction
 
-**camera_positions** is a Blender add-on that provides the ability to store five camera positions and recall them with a single button click.
+**Camera Positions** is a Blender add-on that provides the ability to store five camera positions and recall them with a single button click.
 
 ![image](https://user-images.githubusercontent.com/11555816/183298349-bffd37e2-07ed-48d2-bf1c-3cbd9578a16c.png)
 
